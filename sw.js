@@ -16,7 +16,7 @@
 // zichzelf. Dat is de garantie.
 // =============================================================
 
-const VERSIE = "2026-12-06-1256-2b037ad";            // ROBOT-VERSIE (niet met de hand wijzigen)
+const VERSIE = "2026-12-06-1257-fd1de78";            // ROBOT-VERSIE (niet met de hand wijzigen)
 const PREFIX = "nmw-";         // eigen opslag: alle apps op dit adres delen een opslag
 const CACHE = PREFIX + VERSIE;
 
